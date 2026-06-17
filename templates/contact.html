@@ -1,0 +1,121 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<!-- start page title -->
+        <section class="page-title-big-typography bg-dark-gray cover-background pb-0 top-space-padding overlap-height" style="background-image: url('{% static 'images/demo-beauty-salon-title-bg.jpg' %}')">
+            <div class="container">
+                <div class="row align-items-center justify-content-center extra-very-small-screen">
+                    <div class="col-lg-6 col-md-8 position-relative text-center page-title-extra-small" data-anime='{ "el": "childs", "translateY": [-15, 0], "perspective": [1200,1200], "scale": [1.1, 1], "rotateX": [50, 0], "opacity": [0,1], "duration": 800, "delay": 200, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                        <h1 class="alt-font text-white mb-0">Contact us</h1>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end page title --> 
+        <!-- start section -->  
+        <section class="position-relative z-index-1 pb-0">
+            <div class="d-none d-md-flex mb-1">
+                <a href="#down-section" class="section-link absolute-middle-center top-0">
+                    <div class="d-flex justify-content-center align-items-center mx-auto rounded-circle h-70px w-70px fs-22 text-dark-gray bg-white box-shadow-bottom">
+                        <i class="ti-mouse"></i>
+                    </div>
+                </a>
+            </div>
+            <div class="container">
+                <div class="row justify-content-center align-items-center"> 
+                    <div class="col-lg-6 pb-7 sm-pb-40px" data-anime='{ "el": "childs", "translateY": [30, 0], "opacity": [0,1], "duration": 600, "delay": 100, "staggervalue": 300, "easing": "easeOutQuad" }'> 
+                        <span class="fs-16 text-uppercase text-gradient-san-blue-new-york-red fw-700 mb-10px ls-1px d-inline-block">Book your appointment</span>
+                        <h2 class="alt-font fw-400 text-dark-gray ls-minus-1px w-80 lg-w-100 mb-40px sm-mb-30px">We would love to hear from you.</h2>
+                        <div class="row row-cols-1 row-cols-sm-2 mb-30px xs-mb-25px">
+                            <div class="col last-paragraph-no-margin xs-mb-25px">
+                                <span class="fs-18 fw-600 text-dark-gray">Visit Sai Saloon</span>
+                                <div class="h-1px w-80 sm-w-100 bg-dark-gray mt-10px mb-10px"></div>
+                                <p class="w-75 lg-w-90">Sai Saloon, Your Salon Address, Surat, Gujarat</p>
+                            </div>
+                            <div class="col">
+                                <span class="fs-18 fw-600 text-dark-gray">Book appointment</span>
+                                <div class="h-1px w-80 sm-w-100 bg-dark-gray mt-10px mb-10px"></div>
+                                <div class="w-100 d-block">
+                                    <a href="mailto:info@saisaloon.com">info@saisaloon.com</a><br><a href="mailto:booking@saisaloon.com">booking@saisaloon.com</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row row-cols-1 row-cols-sm-2">
+                            <div class="col last-paragraph-no-margin xs-mb-25px">
+                                <span class="fs-18 fw-600 text-dark-gray">Let's talk with us</span>
+                                <div class="h-1px w-80 sm-w-100 bg-dark-gray mt-10px mb-10px"></div>
+                                <div class="w-100 d-block">
+                                    <span class="d-block"><span class="fw-600 text-dark-gray">Phone:</span> <a href="tel:+917069683976" class="text-medium-gray">+91 70696 83976</a></span>
+                                    <span class="d-block"><span class="fw-600 text-dark-gray">WhatsApp:</span> <a href="https://wa.me/917069683976" class="text-medium-gray" target="_blank">+91 70696 83976</a></span>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <span class="fs-18 fw-600 text-dark-gray">Opening hours</span>
+                                <div class="h-1px w-80 sm-w-100 bg-dark-gray mt-10px mb-10px"></div>
+                                <div class="w-100 d-block">
+                                    <span class="d-block"><span class="fw-600 text-dark-gray">Mon - Fri:</span> 09 am to 08 pm</span>
+                                    <span class="d-block"><span class="fw-600 text-dark-gray">Sat - Sun:</span> 09 am to 06 pm</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div> 
+                    <div class="col-lg-5 offset-lg-1 align-self-end contact-form-style-03 sm-mb-50px"> 
+                        <div class="bg-dark-gray box-shadow-double-large p-13 lg-p-10 border-radius-10px position-relative overflow-hidden">
+                            <h2 class="alt-font text-white xs-mb-15px fancy-text-style-4 ls-minus-1px">Say  
+                                <span data-fancy-text='{ "effect": "rotate", "string": ["hello!", "hallå!", "salve!"] }'></span> 
+                            </h2>
+                            <form action="{% url 'contact' %}" method="post">
+                                {% csrf_token %}
+                                <div class="position-relative form-group mb-20px">
+                                    <span class="form-icon"><i class="bi bi-person icon-extra-medium"></i></span>
+                                    <input class="ps-0 border-radius-0px fs-17 bg-transparent border-color-transparent-white-light placeholder-medium-gray form-control required" type="text" name="name" required placeholder="Enter your name*">
+                                </div>
+                                <div class="position-relative form-group mb-20px">
+                                    <span class="form-icon"><i class="bi bi-envelope icon-extra-medium"></i></span>
+                                    <input class="ps-0 border-radius-0px fs-17 bg-transparent border-color-transparent-white-light placeholder-medium-gray form-control required" type="email" name="email" required placeholder="Enter your email address*">
+                                </div>
+                                <div class="position-relative form-group mb-20px">
+                                    <span class="form-icon"><i class="bi bi-telephone icon-extra-medium"></i></span>
+                                    <input class="ps-0 border-radius-0px fs-17 bg-transparent border-color-transparent-white-light placeholder-medium-gray form-control required" type="text" name="phone" required placeholder="Enter your phone number*">
+                                </div>
+                                <div class="position-relative form-group form-textarea mt-15px mb-12"> 
+                                    <textarea class="ps-0 border-radius-0px fs-17 bg-transparent border-color-transparent-white-light placeholder-medium-gray form-control" name="message" placeholder="Enter your message" rows="4"></textarea>
+                                    <span class="form-icon"><i class="bi bi-chat-square-dots icon-extra-medium"></i></span>
+                                    <input type="hidden" name="redirect" value="">
+                                    <button class="btn btn-medium btn-white btn-box-shadow mt-30px fw-700 submit btn-round-edge" type="submit">Send message</button>
+                                    <div class="form-results mt-20px d-none"></div>
+                                </div>
+                            </form>
+                            <div class="w-200px h-200px xs-w-150px xs-h-150px border-radius-100 bg-gradient-solitude-blue-fair-pink d-flex align-items-center justify-content-center position-absolute right-minus-30px xs-right-minus-20px bottom-minus-60px xs-bottom-minus-40px">
+                                <img src="{% static 'images/demo-beauty-salon-story-02.png' %}" class="h-85px" alt="">
+                            </div>
+                        </div>
+                    </div> 
+                </div> 
+            </div>
+        </section>
+        <!-- end section --> 
+        <!-- start map section --> 
+<section class="p-0" id="down-section">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-12 p-0">
+
+                <iframe
+                    src="https://www.google.com/maps?q=Sai%20Salon%20Prauge%20Apartment%20Soham%20Park%20Adajan%20Gam%20L.P.%20Savani%20Surat%20Gujarat%20395009&output=embed"
+                    width="100%"
+                    height="550"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+
+            </div>
+        </div>
+    </div>
+</section>
+        <!-- end map section -->
+
+{% endblock %}

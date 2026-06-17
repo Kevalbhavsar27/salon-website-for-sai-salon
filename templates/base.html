@@ -1,0 +1,174 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Sai Saloon</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="author" content="Techhnolic">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <meta name="description" content="Sai Saloon - Premium beauty salon, haircut, styling and grooming services.">
+
+    <link rel="shortcut icon" href="{% static 'images/favicon.png' %}">
+    <link rel="apple-touch-icon" href="{% static 'images/apple-touch-icon-57x57.png' %}">
+    <link rel="apple-touch-icon" sizes="72x72" href="{% static 'images/apple-touch-icon-72x72.png' %}">
+    <link rel="apple-touch-icon" sizes="114x114" href="{% static 'images/apple-touch-icon-114x114.png' %}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link rel="stylesheet" href="{% static 'css/vendors.min.css' %}">
+    <link rel="stylesheet" href="{% static 'css/icon.min.css' %}">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'css/responsive.css' %}">
+    <link rel="stylesheet" href="{% static 'demos/beauty-salon/beauty-salon.css' %}">
+</head>
+
+<body data-mobile-nav-trigger-alignment="right" data-mobile-nav-style="modern" data-mobile-nav-bg-color="#2E3844" class="custom-cursor">
+
+    <div class="cursor-page-inner">
+        <div class="circle-cursor circle-cursor-inner"></div>
+        <div class="circle-cursor circle-cursor-outer"></div>
+    </div>
+
+    <header>
+        <nav class="navbar navbar-expand-lg header-transparent bg-transparent border-bottom border-color-transparent-white-light disable-fixed">
+            <div class="container-fluid">
+
+                <div class="col-auto col-xxl-3 col-lg-2 me-lg-0 me-auto">
+                    <a class="navbar-brand" href="{% url 'home' %}">
+                        <img src="{% static 'images/demo-beauty-salon-logo-white.png' %}" data-at2x="{% static 'images/demo-beauty-salon-logo-white@2x.png' %}" alt="Sai Saloon" class="default-logo">
+                        <img src="{% static 'images/demo-beauty-salon-logo-black.png' %}" data-at2x="{% static 'images/demo-beauty-salon-logo-black@2x.png' %}" alt="Sai Saloon" class="alt-logo">
+                        <img src="{% static 'images/demo-beauty-salon-logo-black.png' %}" data-at2x="{% static 'images/demo-beauty-salon-logo-black@2x.png' %}" alt="Sai Saloon" class="mobile-logo">
+                    </a>
+                </div>
+
+                <div class="col-auto menu-order position-static">
+                    <button class="navbar-toggler float-start" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-line"></span>
+                        <span class="navbar-toggler-line"></span>
+                        <span class="navbar-toggler-line"></span>
+                        <span class="navbar-toggler-line"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav">
+                            <li class="nav-item"><a href="{% url 'home' %}" class="nav-link">Home</a></li>
+                            <li class="nav-item"><a href="{% url 'about' %}" class="nav-link">Story</a></li>
+                            <li class="nav-item"><a href="{% url 'services' %}" class="nav-link">Services</a></li>
+                            <li class="nav-item"><a href="{% url 'wedding' %}" class="nav-link">Wedding</a></li>
+                            <li class="nav-item"><a href="{% url 'review' %}" class="nav-link">Review</a></li>
+                            <li class="nav-item"><a href="{% url 'contact' %}" class="nav-link">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-auto col-xxl-3 col-lg-2 text-end d-none d-sm-flex">
+                    <div class="header-icon">
+                        <div class="d-none d-xxl-inline-block me-25px lg-me-0">
+                            <a href="tel:1800222000" class="widget-text text-white-hover fs-17">
+                                <i class="feather icon-feather-phone-call me-10px"></i>1 800 222 000
+                            </a>
+                        </div>
+
+                        <div class="header-button">
+                            <a href="{% url 'contact' %}" class="btn btn-very-small border-1 btn-transparent-white-light btn-round-edge">
+                                Let's talk
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    {% block content %}
+    {% endblock %}
+
+    <footer class="p-0 bg-gradient-blue-ironstone-brown">
+        <div class="pt-40px pb-40px border-bottom border-color-transparent-white-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 text-center">
+                        <h6 class="text-white mb-0 alt-font">
+                            Everyone can discover their hidden beauty.
+                            <a href="{% url 'contact' %}" class="text-white text-decoration-line-bottom-medium d-inline-block">
+                                Book an appointment
+                            </a>
+                            <i class="bi bi-arrow-right align-middle icon-extra-medium ms-10px"></i>
+                        </h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row justify-content-center pt-55px pb-55px sm-pt-40px sm-pb-40px">
+
+                <div class="col-lg-3 col-md-12 col-sm-6 last-paragraph-no-margin text-center text-sm-start text-md-center text-lg-start md-mb-30px">
+                    <a href="{% url 'home' %}" class="footer-logo d-inline-block">
+                        <img src="{% static 'images/demo-beauty-salon-logo-white.png' %}" data-at2x="{% static 'images/demo-beauty-salon-logo-white@2x.png' %}" alt="Sai Saloon">
+                    </a>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-sm-6 sm-mb-30px last-paragraph-no-margin text-center text-sm-start">
+                    <span class="d-block text-base-color fs-15 ls-1px mb-5px text-uppercase fw-600">Get in touch</span>
+                    <p class="lh-30 w-80 text-white lg-w-100">Your salon address here</p>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-sm-6 xs-mb-30px last-paragraph-no-margin text-center text-sm-start">
+                    <span class="d-block text-base-color fs-15 ls-1px mb-5px text-uppercase fw-600">Need support?</span>
+                    <a href="tel:1800222000" class="text-white lh-30">1-800-222-000</a><br>
+                    <a href="mailto:info@saisaloon.com" class="text-white">info@saisaloon.com</a>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-sm-6 last-paragraph-no-margin text-center text-sm-start">
+                    <span class="d-block text-base-color fs-15 ls-1px mb-10px text-uppercase fw-600">Connect with us</span>
+                    <div class="elements-social social-icon-style-09">
+                        <ul class="medium-icon light">
+                            <li><a class="facebook" href="https://www.facebook.com/" target="_blank"><i class="fa-brands fa-facebook-f"></i><span></span></a></li>
+                            <li><a class="instagram" href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i><span></span></a></li>
+                            <li><a class="twitter" href="https://www.twitter.com/" target="_blank"><i class="fa-brands fa-twitter"></i><span></span></a></li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="pt-20px pb-20px border-top border-color-transparent-white-light">
+            <div class="container">
+                <div class="row align-items-center">
+
+                    <div class="col-xxl-8 col-lg-7 text-center text-lg-start md-mb-10px">
+                        <ul class="footer-navbar fs-16">
+                            <li class="nav-item"><a href="{% url 'home' %}" class="nav-link">Home</a></li>
+                            <li class="nav-item"><a href="{% url 'about' %}" class="nav-link">Story</a></li>
+                            <li class="nav-item"><a href="{% url 'services' %}" class="nav-link">Services</a></li>
+                            <li class="nav-item"><a href="{% url 'wedding' %}" class="nav-link">Wedding</a></li>
+                            <li class="nav-item"><a href="{% url 'review' %}" class="nav-link">Review</a></li>
+                            <li class="nav-item"><a href="{% url 'contact' %}" class="nav-link">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-xxl-4 col-lg-5 fs-16 last-paragraph-no-margin text-white text-center text-lg-start">
+                        <p>
+                            &copy; 2026 Sai Saloon. Powered by
+                            <a href="#" class="text-decoration-line-bottom text-white">Techhnolic</a>
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{% static 'js/jquery.js' %}"></script>
+    <script src="{% static 'js/vendors.min.js' %}"></script>
+    <script async defer src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap"></script>
+    <script src="{% static 'js/main.js' %}"></script>
+    
+</body>
+</html>
